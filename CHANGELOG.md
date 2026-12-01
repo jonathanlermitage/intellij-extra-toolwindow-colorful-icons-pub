@@ -1,5 +1,9 @@
 # Extra ToolWindow Colorful Icons Change Log
 
+## 2027.1.1 (WIP)
+* the minimal IDE version is now 2026.1.5.2.
+* fix usage of some JetBrains deprecated APIs, improving the compatibility with future IDEs (2027.1+).
+
 ## 2026.1.17 (2026/11/18)
 * improve support of the `Unit Tests` Run Configuration icon in Rider. The `Tests` tool window icon was colored, but not the Run Configuration icon.
 * support the Rust Cargo tool window icon.
